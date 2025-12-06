@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="35dp"
+            android:layout_marginStart="13dp"
+            android:text="Калькулятор ЕГЭ"
+            android:textAlignment="viewStart"
+            android:textColor="#1E4391"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:rowCount="2"
+            android:columnCount="2">
+
+            <EditText
+                android:id="@+id/TextMath"
+                android:layout_width="149dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="Математика"
+                android:textSize="15sp"
+                android:textAlignment="viewStart"
+                android:backgroundTint="#15306B"/>
+
+            <EditText
+                android:id="@+id/TextRus"
+                android:layout_width="149dp"
+                android:layout_height="wrap_content"
+                android:hint="Русский язык"
+                android:layout_marginTop="20dp"
+                android:textSize="15sp"
+                android:layout_marginLeft="20dp"
+                android:textAlignment="viewStart"/>
+
+            <EditText
+                android:id="@+id/TextChemistry"
+                android:layout_width="149dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="Химия"
+                android:textSize="15sp"
+                android:textAlignment="viewStart"/>
+
+            <EditText
+                android:id="@+id/TextPhysics"
+                android:layout_width="149dp"
+                android:layout_height="wrap_content"
+                android:hint="Физика"
+                android:layout_marginTop="20dp"
+                android:textSize="15sp"
+                android:layout_marginLeft="20dp"
+                android:textAlignment="viewStart"/>
+
+            <EditText
+                android:id="@+id/TextSocial"
+                android:layout_width="149dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="Обществознание"
+                android:textSize="15sp"
+                android:textAlignment="viewStart"/>
+
+            <EditText
+                android:id="@+id/TextIt"
+                android:layout_width="149dp"
+                android:layout_height="wrap_content"
+                android:hint="Информатика"
+                android:layout_marginTop="20dp"
+                android:textSize="15sp"
+                android:layout_marginLeft="20dp"
+                android:textAlignment="viewStart"/>
+
+            <EditText
+                android:id="@+id/TextForeign"
+                android:layout_width="149dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:hint="Иностранный язык"
+                android:textSize="15sp"
+                android:textAlignment="viewStart"/>
+
+            <EditText
+                android:id="@+id/TextGeography"
+                android:layout_width="149dp"
+                android:layout_height="wrap_content"
+                android:hint="География"
+                android:layout_marginTop="20dp"
+                android:textSize="15sp"
+                android:layout_marginLeft="20dp"
+                android:textAlignment="viewStart"/>
+
+        </GridLayout>
+
+        <Button
+            android:id="@+id/resultButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Показать Результаты"
+            android:backgroundTint="#15306B"
+            android:layout_marginTop="20dp">
+
+        </Button>
+        <TextView
+            android:id="@+id/errorText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Отсутствует одно из обязательных полей (Русский язык, Математика)"
+            android:textColor="#FF0000"
+            android:textSize="18dp"
+            android:layout_marginStart="13dp"
+            android:layout_marginTop="20dp"
+            android:visibility="gone"/>
+
+
+    </LinearLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ярулина Мария Т-423901-ИСиТ"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.076"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.977" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
